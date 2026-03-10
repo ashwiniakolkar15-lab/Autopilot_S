@@ -355,7 +355,7 @@ function getWeeksInYear(year) {
 }
 
 function formatDate(date) {
-    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Nov', 'Dec'];
     return `${date.getDate()} ${months[date.getMonth()]}`;
 }
 
@@ -1199,4 +1199,5 @@ function openDeptWiseReport(deptId, mode) {
 
 $('#btnBack').click(function () {
     $('#divDrilldown').hide();
+
 });
